@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welfare 2026 – Ne ho diritto? · CISL FP Padova Rovigo</title>
+<meta name="description" content="350 euro di buoni acquisto per i dipendenti della Sanità Veneta: il 15 dicembre si parte. Verifica con la tua data di assunzione se presumibilmente ne hai diritto.">
+<meta property="og:title" content="Welfare 2026: il 15 dicembre si parte">
+<meta property="og:description" content="350 euro di buoni acquisto. Verifica con la tua data di assunzione se presumibilmente ne hai diritto.">
+<meta property="og:image" content="https://aki1806-droid.github.io/calendario-cisl/welfare-2026/hero.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Verde CISL, giallo e verde chiaro d'accento, Poppins; una colonna, mobile first */
+:root{--bg:#F2F7F3;--card:#FFFFFF;--ink:#10231A;--mute:#4B5E54;--green:#0A6B37;--deep:#0B5A2E;--yellow:#FFD400;--lime:#9BE15D;--line:#D5E5DA;--ok:#0A6B37;--no:#A33A00;--warn:#FFF6C2}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1611;--card:#14231B;--ink:#EAF3EE;--mute:#A9BDB1;--green:#178A4B;--line:#274234;--ok:#6FDB9C;--no:#FF9F6B;--warn:#3A3410}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Poppins',system-ui,sans-serif;line-height:1.5}
+h1,h2{margin:0;font-weight:800;line-height:1.06;letter-spacing:-.5px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:660px;margin:0 auto;padding:0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 10px 30px rgba(11,90,46,.08)}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-10px)}}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(255,212,0,.6)}100%{box-shadow:0 0 0 16px rgba(255,212,0,0)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#fff;padding:10px 0;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top img{height:54px;width:auto}
+.top span{font-size:11px;font-weight:600;color:#4B5E54;text-align:right;line-height:1.35}
+.hero{position:relative;color:#fff;background:#0B5A2E url(foto.jpg) 60% top/auto 62% no-repeat;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,90,46,.35) 0,rgba(11,90,46,.8) 34%,#0B5A2E 58%)}
+.hero .wrap{position:relative;padding-top:150px;padding-bottom:46px}
+.pill{display:inline-block;background:var(--lime);color:#0B3D20;font-weight:700;font-size:11px;letter-spacing:3px;padding:8px 14px;border-radius:30px;animation:up .6s both}
+.hero h1{font-size:clamp(46px,13.5vw,84px);margin-top:16px;animation:up .7s .1s both}
+.hero h1 span{color:var(--yellow);display:block}
+.hero .sub{font-size:17px;margin:14px 0 0;max-width:340px;animation:up .7s .2s both}
+.buono{width:230px;margin:6px -14px -8px auto;animation:float 5s ease-in-out infinite}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:6px;animation:up .7s .4s both}
+.count div{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px 4px;text-align:center;font-size:10px;font-weight:600;letter-spacing:2px}
+.count b{display:block;font-weight:800;font-size:30px;line-height:1.1;color:var(--yellow);font-variant-numeric:tabular-nums}
+.hero .note{font-size:13px;margin:16px 0 0;opacity:.92}
+</style>
+<div class="top"><div class="wrap"><img src="logo.png" alt="CISL FP Padova Rovigo" width="112" height="54"><span>Al fianco di chi cura, assiste<br>e garantisce i servizi pubblici</span></div></div>
+<header class="hero">
+<div class="wrap">
+<span class="pill">WELFARE 2026 · SANITÀ VENETA</span>
+<h1>15 dicembre:<span>si parte.</span></h1>
+<p class="sub"><strong><span id="amt">350</span> euro</strong> di buoni acquisto per ogni dipendente.</p>
+<img class="buono" src="buono.png" alt="Buono acquisto da 350 euro" width="230" height="152">
+<div class="count" id="count">
+<div><b id="cd">–</b>GIORNI</div><div><b id="ch">–</b>ORE</div><div><b id="cm">–</b>MINUTI</div><div><b id="cs">–</b>SECONDI</div>
+</div>
+<p class="note" id="countnote">Il 15 dicembre 2026 è la data entro cui, secondo la delibera di Azienda Zero, i buoni dovrebbero essere a disposizione del personale del Servizio Sanitario Regionale.</p>
+</div>
+</header>
+
+<style>
+.check{margin-top:-22px;position:relative;border:2px solid var(--yellow)}
+.check h2{font-size:28px}
+.check label{display:block;font-weight:700;font-size:14px;margin:18px 0 6px}
+.check input{width:100%;font:inherit;font-size:18px;padding:14px;border:2px solid var(--green);border-radius:14px;background:var(--card);color:var(--ink);min-height:56px}
+.check button{width:100%;margin-top:12px;min-height:56px;border:0;border-radius:14px;background:var(--green);color:#fff;font:inherit;font-weight:700;font-size:17px;cursor:pointer;transition:transform .15s;animation:ring 1.8s ease-out infinite}
+.check button:active{transform:scale(.97)}
+.res{margin-top:16px;border-radius:16px;padding:16px;border:2px solid var(--line);display:none}
+.res.show{display:flex;gap:12px;align-items:flex-start;animation:up .45s both}
+.res svg{flex:none;width:40px;height:40px}
+.res b{font-weight:800;font-size:21px;display:block;line-height:1.15;margin-bottom:4px}
+.res span{font-size:14px}
+.res.yes{border-color:var(--ok);background:rgba(155,225,93,.16)}.res.yes b{color:var(--ok)}
+.res.nope{border-color:var(--no)}.res.nope b{color:var(--no)}
+.fine{font-size:12px;color:var(--mute);margin:12px 0 0}
+</style>
+<main class="wrap">
+<section class="card check">
+<h2>Ne ho diritto?</h2>
+<p style="margin:8px 0 0;color:var(--mute);font-size:14px">Inserisci la tua data di assunzione: ti diciamo se, presumibilmente, rientri.</p>
+<form id="f">
+<label for="d">Data di assunzione</label>
+<input type="date" id="d" max="2026-12-31" required>
+<button type="submit">Verifica</button>
+</form>
+<div class="res" id="res" role="status" aria-live="polite"><svg id="ri" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path id="rp" d=""/></svg><div><b id="rt"></b><span id="rx"></span></div></div>
+<p class="fine">Verifica indicativa, non ufficiale. Si basa sul requisito indicato ad oggi: presenza in servizio al 1° settembre 2026. La data non viene salvata né inviata a nessuno.</p>
+</section>
+
+<style>
+.sec{margin-top:30px}
+.sec h2{font-size:24px;margin-bottom:14px}
+.facts{display:grid;gap:12px}
+.facts .card{padding:16px;display:flex;gap:14px;align-items:center;opacity:0;transform:translateY(20px);transition:opacity .5s,transform .5s}
+.facts .card.in{opacity:1;transform:none}
+.facts img{width:52px;height:52px;flex:none}
+.facts small{display:block;font-weight:700;letter-spacing:2px;font-size:11px;color:var(--ok)}
+.facts strong{font-weight:800;font-size:18px;display:block;line-height:1.2;margin:2px 0}
+.facts span{font-size:14px;color:var(--mute)}
+.photo{border-radius:22px;overflow:hidden;position:relative;margin-top:14px}
+.photo p{position:absolute;left:0;right:0;bottom:0;margin:0;padding:40px 18px 16px;color:#fff;font-weight:700;font-size:17px;line-height:1.3;background:linear-gradient(0deg,rgba(6,61,31,.92),rgba(6,61,31,0))}
+.todo{background:var(--warn);border-radius:16px;padding:14px 16px;font-size:14px;margin-top:12px}
+.foot{background:#0B3D20;color:#fff;margin-top:34px;padding:28px 0 34px;font-size:14px}
+.foot b{font-weight:800;color:var(--yellow);font-size:20px;display:block;margin-bottom:10px}
+.foot a{color:#fff}
+.foot img{height:60px;width:auto;border-radius:10px;margin-bottom:16px}
+</style>
+<section class="sec">
+<h2>Cosa sappiamo ad oggi</h2>
+<div class="facts">
+<div class="card"><img src="ico-1.png" alt=""><div><small>QUANDO</small><strong>Entro il 15 dicembre 2026</strong><span>Azienda Zero ha autorizzato l'avvio anticipato del servizio per rispettare la scadenza.</span></div></div>
+<div class="card"><img src="ico-2.png" alt=""><div><small>QUANTO</small><strong>350 euro a testa</strong><span>Valore nominale dei buoni acquisto per ciascun lavoratore.</span></div></div>
+<div class="card"><img src="ico-3.png" alt=""><div><small>DOVE</small><strong>Piattaforma DoubleYou</strong><span>Servizio aggiudicato con deliberazione di Azienda Zero n. 713 dell'11 novembre 2026.</span></div></div>
+</div>
+<div class="todo"><strong>Ancora da comunicare:</strong> modalità di accesso alla piattaforma, procedure per usare i buoni e rete degli esercizi e servizi convenzionati.</div>
+<div class="photo"><img src="foto.jpg" alt="Operatori sanitari in corsia" width="1000" height="560"><p>Piattaforma semplice, rete ampia di negozi, pieno utilizzo dei 350 euro: è il nostro impegno.</p></div>
+</section>
+
+<section class="sec">
+<h2>Cosa fare adesso</h2>
+<div class="facts">
+<div class="card"><img src="ico-1.png" alt=""><div><small>1</small><strong>Segna la data</strong><span>Dal 15 dicembre i buoni dovrebbero essere disponibili.</span></div></div>
+<div class="card"><img src="ico-2.png" alt=""><div><small>2</small><strong>Controlla la mail aziendale</strong><span>Lì sono attese le istruzioni per l'accesso.</span></div></div>
+<div class="card"><img src="ico-3.png" alt=""><div><small>3</small><strong>Qualcosa non va?</strong><span>Scrivici o chiamaci: ti aiutiamo noi.</span></div></div>
+</div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+<img src="logo.png" alt="CISL FP Padova Rovigo" width="125" height="60">
+<b>Sempre al fianco dei lavoratori</b>
+Padova · Via del Carmine 3 · <a href="tel:+390498220630">049 822 0630</a><br>
+Rovigo · Viale Tre Martiri 87/a · <a href="tel:+390425399239">0425 399 239</a><br>
+<a href="mailto:fp.padova.rovigo@cisl.it">fp.padova.rovigo@cisl.it</a>
+</div></footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // conto alla rovescia: mezzanotte del 15 dicembre 2026, ora italiana (UTC+1)
+  var target = Date.UTC(2026, 11, 14, 23, 0, 0);
+  var ids = ['cd','ch','cm','cs'];
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+  function tick(){
+    var ms = target - Date.now();
+    if (ms <= 0){
+      document.getElementById('count').style.display = 'none';
+      document.getElementById('countnote').textContent = 'Ci siamo: dal 15 dicembre 2026 i buoni dovrebbero essere a disposizione. Controlla la mail aziendale per le istruzioni.';
+      return false;
+    }
+    var s = Math.floor(ms / 1000);
+    var v = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
+    for (var i = 0; i < 4; i++) document.getElementById(ids[i]).textContent = i ? pad(v[i]) : v[i];
+    return true;
+  }
+  if (tick()) var t = setInterval(function(){ if (!tick()) clearInterval(t); }, 1000);
+
+  var amt = document.getElementById('amt');
+  if (!reduce){
+    var start = null;
+    amt.textContent = '0';
+    requestAnimationFrame(function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / 1300, 1);
+      amt.textContent = Math.round(350 * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    });
+  }
+
+  var cards = document.querySelectorAll('.facts .card');
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold: .2});
+    cards.forEach(function(c){ io.observe(c); });
+  } else cards.forEach(function(c){ c.classList.add('in'); });
+
+  var res = document.getElementById('res'), rt = document.getElementById('rt'), rx = document.getElementById('rx'), rp = document.getElementById('rp');
+  var CHECK = 'M7.5 12.5l3 3 6-6.5', INFO = 'M12 7.5v5.5M12 16.5v.2';
+  document.getElementById('f').addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('d').value;
+    if (!val) return;
+    var today = new Date();
+    var todayStr = today.getFullYear() + '-' + pad(today.getMonth() + 1) + '-' + pad(today.getDate());
+    res.className = 'res';
+    void res.offsetWidth;
+    if (val > todayStr){
+      rp.setAttribute('d', INFO);
+      rt.textContent = 'Data nel futuro';
+      rx.textContent = 'Inserisci la data in cui hai preso servizio.';
+      res.className = 'res show';
+    } else if (val <= '2026-09-01'){
+      rp.setAttribute('d', CHECK);
+      rt.textContent = 'Presumibilmente sì';
+      rx.textContent = 'Risulti in servizio al 1° settembre 2026: se da allora il tuo rapporto di lavoro non si è interrotto, dovresti rientrare tra chi riceve i 350 euro. Attendi le istruzioni dell\'Azienda e, se non arrivano, contattaci.';
+      res.className = 'res show yes';
+    } else {
+      rp.setAttribute('d', INFO);
+      rt.textContent = 'Presumibilmente no';
+      rx.textContent = 'Sei stato assunto dopo il 1° settembre 2026, la data indicata ad oggi come requisito. Le regole definitive non sono ancora state comunicate: se hai dubbi sulla tua situazione, contattaci e la verifichiamo insieme.';
+      res.className = 'res show nope';
+    }
+    res.scrollIntoView({block: 'nearest', behavior: reduce ? 'auto' : 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
