@@ -1,0 +1,26 @@
+{
+  "voce": {"via": "Higgsfield generate_audio", "modello": "elevenlabs_v4", "voice_type": "element", "voice_id": "fc6a1779-e2cb-4d6c-afe3-a68856a912be", "nome": "Luca"},
+  "video_16_9": [
+    "[warmly] Quest'anno, per le feste, la CISL FP di Padova Rovigo fa un regalo ai suoi iscritti.",
+    "Il calendario dei diritti duemilaventisette. Sembra un calendario. [softly] Ma nasconde molto di più.",
+    "Ogni mese, un diritto. Permessi, formazione, congedi, sicurezza, legge centoquattro.",
+    "E poi carriera, riposo, ferie, studio, pensione, tutela contro le aggressioni, straordinario.",
+    "Accanto a ogni mese c'è una pagina in più: Diritti in scena. Una storia di lavoro, il numero da ricordare, i falsi miti smontati, e cosa fare, da subito.",
+    "[excited] Inquadra il QR code: parte il video del mese.",
+    "In fondo trovi il duemilaventisette a colpo d'occhio, e i QR per contatti e sedi, i contratti, l'iscrizione e le convenzioni per gli iscritti.",
+    "Te lo porta il tuo delegato CISL FP. [warmly] Chiedilo.",
+    "I diritti si conoscono. E si difendono insieme. [warmly] Buone feste dalla CISL FP."
+  ],
+  "reel_9_16": [
+    "[warmly] Sembra un calendario. Invece è un regalo che lavora per te, tutto l'anno.",
+    "Dodici mesi, dodici diritti.",
+    "Per ogni mese, una storia, i numeri giusti, i falsi miti smontati.",
+    "E un QR code: lo inquadri, e parte il video.",
+    "È il regalo di Natale della CISL FP di Padova Rovigo ai suoi iscritti.",
+    "Te lo porta il tuo delegato. [warmly] I diritti si conoscono, e si difendono insieme."
+  ],
+  "clip": {
+    "heygen1_seedance_2_5_720p_5s": {"gennaio": "18a48ff02a735d8d92625472bfbeff90", "marzo": "ce2858b1b46f57dcac152873bc1f3b66", "aprile": "cf30d2c2ed51505f9556b4474010f693", "ottobre": "66da30d6da8852e2979ecd7dfb6d4458", "novembre": "2e99d78f5ae45944b3bd5c62df28a18d", "luglio": "b582fb8a97c550c4bb8e53ad598a568c"},
+    "higgsfield": {"copertina_seedance": "ef173612-f214-4347-9f5f-8e7ea268e181", "dicembre_seedance": "fcb8fbee-abc9-40c9-a6cd-6543dc889c58", "agosto_magi2": "3838406e-fb0b-4d32-9434-63edea455a82", "settembre_magi2": "d482592e-80b3-4111-8966-1411adcf5a8d", "maggio_magi2": "5f13fa58-da4e-4e0e-aa0f-d98d59e4e215", "febbraio_magi2": "dc557299-6d34-40de-8ad7-5837c6782956"}
+  }
+}
