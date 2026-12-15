@@ -12,7 +12,7 @@ for v,gap,shots,sub,cart in piano.O:
 .cart{{position:absolute;left:64px;top:60px;background:rgba(15,68,25,.92);border-left:10px solid #FFD600;padding:22px 34px;border-radius:6px}}
 .cart .t{{font-family:'Playfair Display';font-weight:900;font-size:64px;color:#FFD600;line-height:1}}.cart .s{{color:#fff;font-size:32px;font-weight:600;margin-top:8px}}
 .sub{{position:absolute;left:50%;transform:translateX(-50%);bottom:56px;max-width:1560px;background:rgba(10,40,16,.82);color:#fff;font-weight:600;font-size:40px;line-height:1.28;padding:16px 34px;border-radius:12px;text-align:center}}
-</style>{lg}{cc}<div class=sub>{h(sub)}</div>'''))
+</style>{lg}{cc}'''))
 # end card 16:9
 pages.append(('fine_o.png',1920,1080,f'''<style>{FONT}body{{width:1920px;height:1080px;background:radial-gradient(circle at 70% 30%,#1A6B2A,#0F4419 70%);font-family:Barlow;color:#fff;position:relative}}
 .logo{{position:absolute;top:70px;left:120px;width:230px;background:#fff;border-radius:22px;padding:14px 18px}}
@@ -31,12 +31,12 @@ for v,gap,shots,sub,cart in piano.R:
 .k{{font-weight:700;letter-spacing:.14em;font-size:26px;color:#FFD600;text-transform:uppercase}}
 .t{{font-family:'Playfair Display';font-weight:900;font-size:92px;line-height:1;margin-top:18px}}.s{{font-size:40px;font-weight:600;color:#e6f1e8;margin-top:12px}}
 .logo{{position:absolute;top:80px;right:56px;width:150px;background:#fff;border-radius:16px;padding:9px 12px}}
-.bot{{position:absolute;left:0;right:0;top:1500px;bottom:0;background:#0F4419;padding:44px 60px 0;text-align:center}}
+.bot{{position:absolute;left:0;right:0;top:1500px;bottom:0;background:#0F4419;display:flex;align-items:center;justify-content:center}}
 .sub{{font-size:44px;font-weight:600;line-height:1.25;min-height:170px;display:flex;align-items:center;justify-content:center}}
-.pill{{display:inline-block;margin-top:26px;background:#FFD600;color:#0F4419;font-weight:800;font-size:36px;padding:16px 36px;border-radius:60px}}
+.pill{{display:inline-block;background:#FFD600;color:#0F4419;font-weight:800;font-size:44px;padding:20px 44px;border-radius:60px}}
 .bar{{position:absolute;left:0;right:0;top:1494px;height:8px;background:#FFD600}}
 </style><div class=top><div class=k>Calendario dei diritti 2027</div><div class=t>{h(cart[0])}</div><div class=s>{h(cart[1])}</div></div><img class=logo src=logo.png>
-<div class=bar></div><div class=bot><div class=sub>{h(sub)}</div><div class=pill>Te lo porta il tuo delegato</div></div>'''))
+<div class=bar></div><div class=bot><div class=pill>Te lo porta il tuo delegato</div></div>'''))
 pages.append(('fine_r.png',1080,1920,f'''<style>{FONT}body{{width:1080px;height:1920px;background:radial-gradient(circle at 70% 25%,#1A6B2A,#0F4419 70%);font-family:Barlow;color:#fff;position:relative;text-align:center}}
 .logo{{width:260px;background:#fff;border-radius:24px;padding:14px 18px;margin:300px auto 0;display:block}}
 h1{{font-family:'Playfair Display';font-weight:900;font-size:96px;line-height:1.05;margin-top:110px}} h1 em{{color:#FFD600;font-style:italic;font-weight:700}}
