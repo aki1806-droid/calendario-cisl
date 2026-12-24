@@ -1183,6 +1183,7 @@ F.onsubmit=async e=>{
  q.set('entry.1282967796',ente.value==='altro'?v('aAltro'):ente.value);
  if(terr.value==='altro'){q.set('entry.302927005','__other_option__');q.set('entry.302927005.other_option_response','Altro territorio');}else q.set('entry.302927005',terr.value);
  q.set('entry.380918860',CONSENSO);
+ q.set('fvv','1');q.set('pageHistory','0,1'); /* le domande stanno nella seconda pagina del modulo: senza questo Google salva una riga vuota */
  inCorso=true;B.disabled=true;B.textContent='Invio in corso…';E.textContent='';
  try{
   /* Google non lascia leggere la risposta: se la rete non c'è, fetch fallisce e i dati restano nel modulo */
